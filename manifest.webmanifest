@@ -1,0 +1,13 @@
+{
+  "name": "SizeMaxxing",
+  "short_name": "SizeMaxxing",
+  "description": "Men's health and confidence training: structured, safety-first, and measurable.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#101417",
+  "theme_color": "#101417",
+  "icons": [
+    { "src": "/brand/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/brand/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
